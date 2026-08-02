@@ -1,0 +1,2 @@
+packages:
+  - local: ../../  # points to the dbt_schema_aware_pipeline package

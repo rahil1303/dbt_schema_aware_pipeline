@@ -1,0 +1,29 @@
+name: dbt_schema_aware_pipeline
+version: "0.1.0"
+config-version: 2
+
+profile: default
+
+macro-paths: ["macros"]
+test-paths: ["tests"]
+docs-paths: ["docs"]
+
+vars:
+  # Users define their schema contracts here.
+  # Example:
+  #
+  # dbt_schema_aware_pipeline:
+  #   contracts:
+  #     stg_tracks:
+  #       energy:
+  #         type: bounded_float
+  #         min: 0.0
+  #         max: 1.0
+  #       tempo:
+  #         type: bounded_float
+  #         min: 50
+  #         max: 250
+  #       track_name:
+  #         type: identifier
+  #         max_length: 500
+  dbt_schema_aware_pipeline: {}

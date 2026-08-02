@@ -1,0 +1,17 @@
+# dbt
+target/
+dbt_packages/
+logs/
+package-lock.yml
+
+# Seeds — too large for GitHub, user loads manually
+integration_tests/spotify_pipeline/seeds/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
+
+# macOS
+.DS_Store
